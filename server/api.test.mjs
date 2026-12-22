@@ -12,7 +12,7 @@ let dataDir;
 before(async () => {
   dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sheger-test-'));
   const { app } = createApp({ dataDir, distDir: path.join(dataDir, 'no-dist'), staffPasscode: '2468' });
-  server = app.listen(0, '127.0.0.1');
+  server = app.listen(0, '0.0.0.0');
   await new Promise((resolve) => server.once('listening', resolve));
   const { port } = server.address();
   baseUrl = `http://127.0.0.1:${port}`;
