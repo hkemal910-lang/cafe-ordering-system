@@ -115,13 +115,13 @@ test('staff orders endpoint is private without a valid session', async () => {
   assert.equal(res.status, 401);
 
   const forged = await request('/api/staff/orders', { headers: { cookie: 'sheger_staff=abc.def' } });
-  assert.equal(forged.status, 401);
+  assert.equal(forged.res.status, 401);
 
   const patch = await request('/api/staff/orders/anything', {
     method: 'PATCH',
     body: JSON.stringify({ status: 'completed' }),
   });
-  assert.equal(patch.status, 401);
+  assert.equal(patch.res.status, 401);
 });
 
 test('staff login rejects a wrong passcode', async () => {
