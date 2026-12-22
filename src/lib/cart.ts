@@ -1,13 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import type { CartLine, Product } from '../types';
+import type { CartLine, CartState, Product } from '../types';
 
 const STORAGE_KEY = 'sheger.cart.v1';
-
-export type CartState = {
-  tableNumber: string;
-  note: string;
-  lines: CartLine[];
-};
 
 const EMPTY: CartState = { tableNumber: '', note: '', lines: [] };
 

@@ -49,3 +49,9 @@ export type Order = {
 };
 
 export type CartLine = { productId: string; quantity: number; specialInstructions: string };
+
+export type CartState = {
+  tableNumber: string;
+  note: string;
+  lines: CartLine[];
+};
