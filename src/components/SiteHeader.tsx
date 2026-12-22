@@ -20,14 +20,19 @@ export function SiteHeader({
   return (
     <header className="site-header">
       <button className="brand" onClick={onHome} aria-label={`${cafeName} — back to menu`}>
-        <span className="brand-mark">S</span>
+        <span className="brand-mark" aria-hidden="true">
+          S
+        </span>
         <span className="brand-text">
           <strong>{cafeName}</strong>
-          <small>Addis Ababa</small>
+          <small>Coffee · Addis Ababa</small>
         </span>
       </button>
       <nav className="site-nav" aria-label="Primary">
-        <button className={`nav-link ${active === 'menu' ? 'is-active' : ''}`} onClick={onHome}>
+        <button
+          className={`nav-link ${active === 'menu' || active === 'track' ? 'is-active' : ''}`}
+          onClick={onHome}
+        >
           Menu
         </button>
         <button className="nav-link" onClick={onStaff}>

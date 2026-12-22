@@ -100,9 +100,9 @@ export function CartDrawer({
         <div className="cart-body">
           {detailed.length === 0 ? (
             <div className="cart-empty">
-              <p className="cart-empty-mark" aria-hidden="true">
-                ☕
-              </p>
+              <span className="cart-empty-mark" aria-hidden="true">
+                S
+              </span>
               <p>Nothing here yet. Add something from the menu and it will show up here.</p>
               <button className="btn btn-dark" onClick={onClose}>
                 Browse menu

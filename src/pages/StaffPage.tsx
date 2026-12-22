@@ -156,9 +156,9 @@ export function StaffPage({ onHome }: Props) {
 
         <main className="staff-login">
           <p className="eyebrow eyebrow-light">Staff access</p>
-          <h1>Sign in to the order board.</h1>
+          <h1>Staff sign in.</h1>
           <p className="staff-login-sub">
-            This area is for café staff. Enter the staff passcode to see incoming table orders.
+            Enter the staff passcode to manage incoming table orders.
           </p>
           <form onSubmit={login} className="staff-form">
             <label className="field">
@@ -193,9 +193,11 @@ export function StaffPage({ onHome }: Props) {
     <div className="staff-shell staff-shell-light">
       <header className="staff-top staff-top-light">
         <div className="brand brand-static">
-          <span className="brand-mark">S</span>
+          <span className="brand-mark" aria-hidden="true">
+            S
+          </span>
           <span className="brand-text">
-            <strong>Order board</strong>
+            <strong>Service</strong>
             <small>Sheger Café · live</small>
           </span>
         </div>
